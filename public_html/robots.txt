@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /php/
+
+Sitemap: https://postal.adv.br/sitemap.xml

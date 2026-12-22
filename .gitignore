@@ -1,0 +1,58 @@
+# --- Credenciais e configuração ---
+.env
+.env.*
+!.env.example
+includes/config.php
+public_html/wp-config.php
+# Contém a senha SMTP no código. Remover esta linha depois de mover a senha
+# para um arquivo ignorado e trocá-la.
+public_html/php/enviar-contato.php
+*.pem
+*.key
+*.p12
+*.pfx
+.htpasswd
+auth.json
+
+# --- Logs (contêm IPs de visitantes) ---
+logs/
+*.log
+error_log
+error_log-*
+
+# --- Configuração antiga do servidor e backups ---
+php.ini*
+.user.ini
+*.bak
+*.bk
+*.old
+*.swp
+*~
+/*.zip
+/*.tar.gz
+/public_html/*.zip
+/public_html/*.tar.gz
+
+# --- Dumps de banco ---
+*.sql
+*.sql.gz
+*.sql.zip
+# Esquemas que fazem parte do plugin, sem dados
+!public_html/wp-content/plugins/litespeed-cache/src/data_structure/*.sql
+
+# --- WordPress: cache e temporários ---
+public_html/wp-content/.litespeed_conf.dat
+public_html/wp-content/litespeed/
+public_html/wp-content/cache/
+public_html/wp-content/upgrade/
+public_html/wp-content/upgrade-temp-backup/
+public_html/wp-content/uploads/wpcode/cache/
+public_html/wp-content/backup*/
+public_html/wp-content/ai1wm-backups/
+public_html/wp-content/updraft/
+
+# --- Sistema e editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
