@@ -3,7 +3,7 @@
     <div class="container d-flex justify-content-end align-items-center gap-4 py-1">
       <a href="tel:<?= PHONE_TEL ?>" class="topbar-link"><i class="bi bi-telephone-fill"></i> <?= PHONE_DISPLAY ?></a>
       <a href="mailto:<?= EMAIL_CONTATO ?>" class="topbar-link"><i class="bi bi-envelope-fill"></i> <?= EMAIL_CONTATO ?></a>
-      <a href="<?= INSTAGRAM_URL ?>" target="_blank" rel="noopener" class="topbar-link"><i class="bi bi-instagram"></i> @postaladvogados</a>
+      <a href="<?= INSTAGRAM_URL ?>" target="_blank" rel="noopener" class="topbar-link"><i class="bi bi-instagram"></i> @postal_advocacia</a>
     </div>
   </div>
 

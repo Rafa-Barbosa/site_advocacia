@@ -64,7 +64,7 @@ require '../includes/header.php';
               <div class="info-contato-icon"><i class="bi bi-instagram"></i></div>
               <div>
                 <h3 class="h6 mb-1">Instagram</h3>
-                <p class="text-secondary small mb-0"><a href="<?= INSTAGRAM_URL ?>" target="_blank" rel="noopener">@postaladvogados</a></p>
+                <p class="text-secondary small mb-0"><a href="<?= INSTAGRAM_URL ?>" target="_blank" rel="noopener">@postal_advocacia</a></p>
               </div>
             </div>
 
